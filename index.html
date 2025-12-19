@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arte com Pimenta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600&family=Inter:wght@800;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        background-color: #434444;
+        color: #cecccc;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overscroll-behavior-y: none;
+      }
+      .font-headline { 
+        font-family: 'Inter', sans-serif; 
+        font-weight: 800;
+        letter-spacing: -0.05em;
+        line-height: 0.9;
+      }
+      .font-conceptual { 
+        font-family: 'Raleway', sans-serif;
+        letter-spacing: 0.05em;
+      }
+      
+      /* Architectural clipping for large text */
+      .text-architectural {
+        white-space: nowrap;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      /* Hide scrollbar */
+      ::-webkit-scrollbar { display: none; }
+      body { -ms-overflow-style: none; scrollbar-width: none; }
+      
+      ::selection {
+        background-color: rgba(0, 139, 139, 0.2);
+        color: #fff;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'pimenta-deep': '#434444',
+              'pimenta-teal': '#008B8B',
+              'pimenta-light': '#cecccc',
+            },
+            fontFamily: {
+              sans: ['Raleway', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.23.26"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
